@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Budget_Calculator_Engine/Budget_Calculator_Engine.csproj" />
+  <Project Path="Budget_Calculator_GUI/Budget_Calculator_GUI.csproj" />
+</Solution>
