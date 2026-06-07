@@ -60,7 +60,7 @@
             // 
             label_Title.AutoSize = true;
             label_Title.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label_Title.Location = new Point(469, 34);
+            label_Title.Location = new Point(328, 34);
             label_Title.Name = "label_Title";
             label_Title.Size = new Size(279, 30);
             label_Title.TabIndex = 0;
@@ -175,7 +175,7 @@
             // label_Total_Expenses_text
             // 
             label_Total_Expenses_text.AutoSize = true;
-            label_Total_Expenses_text.Location = new Point(609, 110);
+            label_Total_Expenses_text.Location = new Point(455, 110);
             label_Total_Expenses_text.Name = "label_Total_Expenses_text";
             label_Total_Expenses_text.Size = new Size(86, 15);
             label_Total_Expenses_text.TabIndex = 14;
@@ -184,7 +184,7 @@
             // label_Remaining_Income_text
             // 
             label_Remaining_Income_text.AutoSize = true;
-            label_Remaining_Income_text.Location = new Point(609, 151);
+            label_Remaining_Income_text.Location = new Point(455, 151);
             label_Remaining_Income_text.Name = "label_Remaining_Income_text";
             label_Remaining_Income_text.Size = new Size(110, 15);
             label_Remaining_Income_text.TabIndex = 15;
@@ -193,7 +193,7 @@
             // label_Savings_Percent_text
             // 
             label_Savings_Percent_text.AutoSize = true;
-            label_Savings_Percent_text.Location = new Point(609, 197);
+            label_Savings_Percent_text.Location = new Point(455, 197);
             label_Savings_Percent_text.Name = "label_Savings_Percent_text";
             label_Savings_Percent_text.Size = new Size(93, 15);
             label_Savings_Percent_text.TabIndex = 16;
@@ -202,7 +202,7 @@
             // label_Budget_Status_text
             // 
             label_Budget_Status_text.AutoSize = true;
-            label_Budget_Status_text.Location = new Point(609, 236);
+            label_Budget_Status_text.Location = new Point(455, 233);
             label_Budget_Status_text.Name = "label_Budget_Status_text";
             label_Budget_Status_text.Size = new Size(83, 15);
             label_Budget_Status_text.TabIndex = 17;
@@ -211,7 +211,7 @@
             // label_Total_Expenses
             // 
             label_Total_Expenses.AutoSize = true;
-            label_Total_Expenses.Location = new Point(745, 113);
+            label_Total_Expenses.Location = new Point(585, 113);
             label_Total_Expenses.Name = "label_Total_Expenses";
             label_Total_Expenses.Size = new Size(34, 15);
             label_Total_Expenses.TabIndex = 18;
@@ -220,7 +220,7 @@
             // label_Remaining_Income
             // 
             label_Remaining_Income.AutoSize = true;
-            label_Remaining_Income.Location = new Point(745, 151);
+            label_Remaining_Income.Location = new Point(585, 151);
             label_Remaining_Income.Name = "label_Remaining_Income";
             label_Remaining_Income.Size = new Size(34, 15);
             label_Remaining_Income.TabIndex = 19;
@@ -229,7 +229,7 @@
             // label_Savings_Percent
             // 
             label_Savings_Percent.AutoSize = true;
-            label_Savings_Percent.Location = new Point(745, 197);
+            label_Savings_Percent.Location = new Point(585, 197);
             label_Savings_Percent.Name = "label_Savings_Percent";
             label_Savings_Percent.Size = new Size(38, 15);
             label_Savings_Percent.TabIndex = 20;
@@ -238,7 +238,7 @@
             // label_Budget_Status
             // 
             label_Budget_Status.AutoSize = true;
-            label_Budget_Status.Location = new Point(745, 241);
+            label_Budget_Status.Location = new Point(585, 233);
             label_Budget_Status.Name = "label_Budget_Status";
             label_Budget_Status.Size = new Size(106, 15);
             label_Budget_Status.TabIndex = 21;
@@ -273,7 +273,7 @@
             Button_Export.TabIndex = 24;
             Button_Export.Text = "Export a Report";
             Button_Export.UseVisualStyleBackColor = true;
-            Button_Export.Click += this.Button_Export_Click;
+            Button_Export.Click += Button_Export_Click;
             // 
             // Budget_GUI
             // 
